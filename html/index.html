@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>FD Fishing</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@500..700&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- casting and fighting, no mouse needed -->
+    <section id="hud" class="hud hidden" aria-live="polite">
+        <div id="fight" class="fight hidden">
+            <canvas id="echo" width="920" height="260"></canvas>
+            <div class="tension">
+                <div class="tension-track"><i id="tension-marker"></i></div>
+                <span>Line tension</span>
+            </div>
+            <p id="fight-line" class="fight-line"></p>
+        </div>
+        <div id="meter" class="meter hidden">
+            <div class="meter-track"><i id="meter-fill"></i></div>
+            <output id="meter-value"></output>
+        </div>
+        <p id="hint" class="hint"></p>
+        <p id="keys" class="keys"></p>
+    </section>
+
+    <aside id="catch-card" class="catch-card hidden" aria-live="polite"></aside>
+
+    <!-- the sonar, also used by traders -->
+    <main id="device" class="device hidden" role="dialog" aria-label="Fishing sonar">
+        <header id="head" class="head"></header>
+        <nav id="softkeys" class="softkeys" aria-label="Pages"></nav>
+        <div id="view" class="view"></div>
+    </main>
+
+    <!-- /fishingadmin -->
+    <main id="admin" class="admin hidden" role="dialog" aria-label="Fishing admin">
+        <h1>Fishing admin</h1>
+        <form id="admin-find" class="find">
+            <label>Player ID <input id="admin-id" type="number" min="1" required></label>
+            <button class="button">Load player</button>
+        </form>
+        <form id="admin-edit" class="hidden">
+            <p id="admin-name" class="who"></p>
+            <label>Level <input id="admin-level" type="number" min="1" required></label>
+            <label>XP <input id="admin-xp" type="number" min="0" max="10000000" required></label>
+            <div class="field">Reel upgrade <span id="admin-reel" class="quantity"></span></div>
+            <div class="field">Line upgrade <span id="admin-line" class="quantity"></span></div>
+            <button class="button main">Save changes</button>
+        </form>
+        <footer>
+            <button id="admin-tournament" class="button" type="button">Start tournament</button>
+            <button id="admin-hotspot" class="button" type="button">Move hotspot</button>
+            <button id="admin-close" class="button" type="button">Close</button>
+        </footer>
+    </main>
+
+    <script src="fight.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
