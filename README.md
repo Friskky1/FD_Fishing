@@ -44,7 +44,7 @@
 
 ## 🚀 Installation
 
-1. 📁 Put `FD_Fishing` in your resources folder.
+1. 📁 Put `FD_Fishing` in your resources folder. If you downloaded the ZIP from GitHub, rename `FD_Fishing-main` to `FD_Fishing`.
 2. 🎒 Add the items to your inventory:
 
    | Inventory | Paste this file | Into | Copy `images/*.png` to |
