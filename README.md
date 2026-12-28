@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src=".github/banner.webp" alt="FD_Fishing: an angler at sunset next to the sonar screen. Fish anywhere, compete in tournaments, sell your catch, track your progress." width="100%">
+
 # 🎣 FD_Fishing
 
 ### Read the water. Work the line. Beat the record.
